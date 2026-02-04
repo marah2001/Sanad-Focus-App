@@ -1,16 +1,11 @@
-# sanad_app
+# 🎓 SANAD: Academic Integrity & Focus System
 
-A new Flutter project.
+![Flutter](https://img.shields.io/badge/Flutter-3.0-blue) ![Dart](https://img.shields.io/badge/Dart-3.0-blue) ![Architecture](https://img.shields.io/badge/Architecture-MVVM-green)
 
-## Getting Started
+**Sanad** is a cross-platform mobile application developed as part of a Master's thesis. It introduces a novel approach to monitoring student integrity during offline study sessions by analyzing device motion patterns ($f(H_t)$ algorithm).
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Key Features
+- **Offline-First Design:** Full functionality without internet using Hive DB.
+- **Smart Motion Detection:** Real-time analysis of accelerometer data to detect distractions.
+- **State Management:** Robust state handling using BLoC pattern.
+- **Clean Architecture:** Scalable MVVM structure.
